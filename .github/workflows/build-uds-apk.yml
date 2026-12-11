@@ -1,12 +1,12 @@
-here
+
 name: Build UDS Android APK
 
-on:
+"on":
   workflow_dispatch:
   push:
     paths:
-      - 'UDS_Android_Project.zip'
-      - '.github/workflows/build-uds-apk.yml'
+      - "UDS_Android_Project.zip"
+      - ".github/workflows/build-uds-apk.yml"
 
 jobs:
   build:
@@ -20,7 +20,7 @@ jobs:
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: "17"
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
